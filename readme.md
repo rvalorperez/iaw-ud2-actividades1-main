@@ -81,7 +81,7 @@ Lee el siguiente enlace [Php.net Error Reporting](https://www.php.net/manual/es/
 2. Escribe un comentario que se visualice en el html resultante sobre el tipo de mensaje que se está produciendo en cada caso. 
 3. Refactoriza el código para que no se produzcan los errores. 
     **Nota** Comenta aquellos que no se necesiten para el correcto funcionamiento del programa
-4. Describe el significado de cada error. ¿Quñe opción activarias para que solo se mostrase ese tipo de error?
+4. Describe el significado de cada error. ¿Qué opción activarias para que solo se mostrase ese tipo de error?
 
 #### Activitad 9
 Escribe un programa que declare 2 variables ``$num1`` y ``$num2`` las inicialice con un número entero y muestre por pantalla
